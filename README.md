@@ -1,2 +1,2 @@
 # Tabtg-ffadrd
-good project
+just editor description
